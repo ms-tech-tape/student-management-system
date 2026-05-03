@@ -91,3 +91,6 @@ ID,Name,Age,Course
 102,Jane Smith,22,Mathematics
 ```
 Because it is a standard text file format, it can be easily backed up, edited manually, or imported into spreadsheet software like Microsoft Excel.
+=======
+# student-management-system
+Console-based Student Management System in C++ using file handling and OOP.
